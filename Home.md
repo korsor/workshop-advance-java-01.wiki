@@ -2,7 +2,7 @@
 
 ## Methods or Functions ?
 * User view
-++ create() // default size = 10
++ create() // default size = 10
 + create(int size): void
 + write(String input): void // FullBufferException
 + read() : String // EmptyBufferException
