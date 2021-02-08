@@ -1,4 +1,4 @@
-# Workshop 01 :: Circular Buffer1. 
+# Workshop 01 :: Circular Buffer
 
 ## Methods or Functions ?
 * a
